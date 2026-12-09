@@ -1473,7 +1473,6 @@
 
         const snowAppear   = smoothstep(5.4, 7.0, sec);
         const groundAppear = smoothstep(5.7, 7.4, sec);
-        const baseGiftAlpha = smoothstep(5.8, 7.0, sec);
 
         const ribbonProg = clamp((sec - 8.68) / 1.50, 0, 1);
         const heartProg  = clamp((sec - 10.25) / 0.95, 0, 1);
@@ -1871,21 +1870,6 @@
             introBoxOpen,
             introBoxFade,
             false
-          );
-        }
-
-        // 2) Miniature silver-blush gift box sitting cleanly ON THE FLOOR below the lowest skirt
-        if (baseGiftAlpha > 0.005) {
-          drawPastelGiftBox(
-            hudCtx,
-            { x: 0, y: 184, z: -14 },
-            14.5,
-            Math.cos(0.38),
-            Math.sin(0.38),
-            cx, cy, scale,
-            0,
-            baseGiftAlpha,
-            true
           );
         }
 
